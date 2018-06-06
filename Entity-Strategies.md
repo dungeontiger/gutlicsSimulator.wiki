@@ -1,0 +1,1 @@
+Entity Strategies determine what an entity does.  This can include fleeing, moving, attacking, changing targets or using an ability or trait.
